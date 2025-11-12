@@ -1,15 +1,18 @@
 from sagittal_brain import run_averages
 import numpy as np
+import subprocess
 
-# input = np.array([
-#     [0, 0, 0, 0, 0],  
-#     [1, 2, 3, 4, 5], 
-#     [1, 1, 1, 1, 1], 
-#     [2, 2, 2, 2, 2]  
-# ])
+# Create input array
+data_input = np.zeros((20,20))
+data_input[-1,:] = 1
 
-test_result = run_averages("test_input.csv","test_output.csv")
+# Expected result
+expected = np.zeros(20)
+expected[-1] = 1
+np.savetxt("brain_sample.csv", data_input, fmt='%d', delimiter=',')
 
-expected = np.array([0,3,1,2])
+# Run program
+subprocess.run(["python","sagittal_brain.py"])
 
-print(test_result, expected)
+result = np.loadtxt('brain_average.csv`, delimiter=",")
+np.testing.assert_array_equal(result, expected)
