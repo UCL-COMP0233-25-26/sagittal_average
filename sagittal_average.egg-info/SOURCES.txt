@@ -1,0 +1,9 @@
+pyproject.toml
+setup.py
+sagittal_average/__init__.py
+sagittal_average/make_input.py
+sagittal_average/sagittal_brain.py
+sagittal_average.egg-info/PKG-INFO
+sagittal_average.egg-info/SOURCES.txt
+sagittal_average.egg-info/dependency_links.txt
+sagittal_average.egg-info/top_level.txt
