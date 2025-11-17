@@ -14,5 +14,5 @@ np.savetxt("brain_sample.csv", data_input, fmt='%d', delimiter=',')
 # Run program
 subprocess.run(["python","sagittal_brain.py"])
 
-result = np.loadtxt('brain_average.csv`, delimiter=",")
+result = np.loadtxt("brain_average.csv", delimiter=",")
 np.testing.assert_array_equal(result, expected)
