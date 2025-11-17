@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sagittal-average"
+version = "0.1.0"
+description = "Sagittal Average package created for COMP0233 coursework"
+authors = [
+    { name = "Charlene", email = "Charlene@example.com" }
+]
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.urls]
+"Homepage" = "https://github.com/Charlene/XXXX"  # 填真实 repo
