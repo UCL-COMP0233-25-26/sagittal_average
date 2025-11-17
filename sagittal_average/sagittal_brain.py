@@ -1,7 +1,9 @@
 from argparse import ArgumentParser, ArgumentDefaultsHelpFormatter
-
 import numpy as np
 
+def calculate_average(data):
+
+    return np.mean(data, axis=1)
 
 def run_averages(file_input='brain_sample.csv', file_output='brain_average.csv'):
     """
@@ -11,14 +13,13 @@ def run_averages(file_input='brain_sample.csv', file_output='brain_average.csv')
 
     The result is the average for each sagittal/horizontal plane (rows)
     """
-    # Open the file to analyse
+    # 1. Open the file to analyse
     planes = np.loadtxt(file_input, dtype=int,  delimiter=',')
 
-    # Calculates the averages through the sagittal/horizontal planes
-    # and makes it as a row vector
-    averages = planes.mean(axis=0)[np.newaxis, :]
 
-    # write it out on my file
+    averages = calculate_average(planes)
+
+    # 3. write it out on my file
     np.savetxt(file_output, averages, fmt='%.1f', delimiter=',')
 
 
