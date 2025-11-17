@@ -8,5 +8,5 @@ version = "0.1.0"
 
 [tool.hatch.build.targets.wheel]
 packages = [
-  "src/sagittal_average_package",
+  "src/sagittal_average",
 ]

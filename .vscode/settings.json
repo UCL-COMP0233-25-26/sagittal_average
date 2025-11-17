@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./sagittal_average/src/sagittal_average_package"
+    ]
+}
