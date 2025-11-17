@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sagittal-average"
+version = "0.1.0"
+authors = [
+  { name="Mengjie", email="zczqmm5@ucl.ac.uk" },
+]
+description = "A package to calculate sagittal averages for the COMP0233 project."
+readme = "README.md"
+requires-python = ">=3.8"
+keywords = ["python", "rse", "ucl"]
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[tool.setuptools.packages]
+find = {where = ["."]} 
