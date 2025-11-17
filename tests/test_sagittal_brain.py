@@ -1,6 +1,6 @@
 import numpy as np
 import os
-from sagittal_brain import run_averages
+from src.sagittal_average.sagittal_brain import run_averages
 
 def test_sagittal_brain():
 
