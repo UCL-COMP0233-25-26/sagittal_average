@@ -22,7 +22,8 @@ def run_averages(file_input='brain_sample.csv', file_output='brain_average.csv')
     np.savetxt(file_output, averages, fmt='%.1f', delimiter=',')
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the command-line interface."""
     parser = ArgumentParser(description="Calculates the average for each sagittal-horizontal plane.",
                             formatter_class=ArgumentDefaultsHelpFormatter)
     parser.add_argument('file_input', nargs='?', default="brain_sample.csv",
@@ -32,3 +33,8 @@ if __name__ == "__main__":
     arguments = parser.parse_args()
 
     run_averages(arguments.file_input, arguments.file_output)
+
+
+if __name__ == "__main__":
+    main()
+

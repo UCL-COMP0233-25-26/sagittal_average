@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sagittal-average"
+version = "0.1.0"
+description = "Calculates the average for each sagittal-horizontal plane"
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = [
+    "numpy",
+]
+authors = [
+    {name = "Charlene"},
+]
+
+[project.scripts]
+sagittal-average = "sagittal_average.sagittal_brain:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sagittal_average*"]
+
