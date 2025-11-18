@@ -1,3 +1,5 @@
+[tool]
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
@@ -5,6 +7,16 @@ build-backend = "hatchling.build"
 [project]
 name = "sagittal_average"
 version = "0.1.0"
+
+[tool.pytest.ini_options]
+testpaths = [
+    "tests"
+]
+python_files = [
+    "test_*.py",
+    "*_test.py"
+]
+
 
 [project.scripts]
 sagittal_average_run = "sagittal_average.command:process"
